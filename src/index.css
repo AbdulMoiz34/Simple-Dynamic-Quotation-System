@@ -1,1 +1,18 @@
 @import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@400..800&display=swap');
+
+* {
+    font-family: "Fustat", sans-serif;
+}
+
+body,
+html,
+#root {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+button {
+    cursor: pointer !important;
+}

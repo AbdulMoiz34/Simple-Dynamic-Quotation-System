@@ -1,6 +1,11 @@
+import { BrowserRouter } from "react-router-dom";
+import { AppRouter } from "./config";
+
 const App = () => {
   return (
-    <div className="">App</div>
+    <BrowserRouter>
+      <AppRouter />
+    </BrowserRouter>
   )
 }
 
